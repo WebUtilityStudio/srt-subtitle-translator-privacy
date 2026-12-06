@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/sitemap.xml

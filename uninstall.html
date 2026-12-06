@@ -3,112 +3,178 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Feedback — SRT Subtitle Translator</title>
+    <title>Feedback &amp; Support — SRT Subtitle Translator | WebUtilityStudio</title>
+    <meta
+      name="description"
+      content="Anonymous uninstall survey and support form for SRT Subtitle Translator by WebUtilityStudio. Zero cookies and zero tracking scripts."
+    />
+    <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23257985'/%3E%3Crect x='5.5' y='8.5' width='20' height='7' rx='3.5' fill='%23FFFFFF'/%3E%3Crect x='10.5' y='20.5' width='20' height='7' rx='3.5' fill='%23A3E4DF'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wus-site-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <style>
       :root {
-        color-scheme: light dark;
-        --bg: #f8fafc;
-        --card: #ffffff;
-        --surface: #f1f5f9;
-        --border: #cbd5e1;
-        --border-subtle: #e2e8f0;
-        --text: #09090b;
-        --muted: #475569;
-        --accent: #7c3aed;
-        --accent-hover: #6d28d9;
-        --accent-soft: #f5f3ff;
-        --accent-soft-text: #5b21b6;
-        --success: #10b981;
-        --success-soft: #ecfdf5;
-        --success-text: #065f46;
-        --danger-text: #b91c1c;
+        --bg: #eff3f4;
+        --surface: #ffffff;
+        --surface-alt: #e4ecee;
+        --border: #bac7cc;
+        --border-strong: #88999f;
+        --text: #0d1b1e;
+        --muted: #384c52;
+        --saltwater: #257985;
+        --saltwater-hover: #1d616b;
+        --mint: #a3e4df;
+        --mint-soft: #b8ede9;
+        --mint-border: #4fa8a2;
+        --mint-text: #082429;
+        --danger: #b91c1c;
       }
 
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #09090b;
-          --card: #18181b;
-          --surface: #27272a;
-          --border: #3f3f46;
-          --border-subtle: #27272a;
-          --text: #fafafa;
-          --muted: #a1a1aa;
-          --accent: #7c3aed;
-          --accent-hover: #8b5cf6;
-          --accent-soft: #2e1065;
-          --accent-soft-text: #ddd6fe;
-          --success: #10b981;
-          --success-soft: #064e3b;
-          --success-text: #a7f3d0;
-          --danger-text: #fca5a5;
-        }
+      html.dark {
+        color-scheme: dark;
+        --bg: #0d1214;
+        --surface: #171f22;
+        --surface-alt: #212c30;
+        --border: #38474d;
+        --border-strong: #52666e;
+        --text: #f4f8f9;
+        --muted: #cbd5d8;
+        --saltwater: #a3e4df;
+        --saltwater-hover: #b8ede9;
+        --mint: #a3e4df;
+        --mint-soft: #1d2b30;
+        --mint-border: #a3e4df;
+        --mint-text: #082429;
+        --danger: #fca5a5;
       }
 
-      * {
-        box-sizing: border-box;
-      }
+      * { box-sizing: border-box; }
 
       body {
         margin: 0;
-        padding: 36px 16px 56px;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         background: var(--bg);
         color: var(--text);
         line-height: 1.55;
+        display: flex;
+        flex-direction: column;
       }
 
-      main {
-        max-width: 620px;
+      .container { max-width: 680px; width: 100%; margin: 0 auto; padding: 0 18px; }
+
+      header {
+        background: var(--surface);
+        border-bottom: 1.5px solid var(--border);
+      }
+
+      .nav {
+        max-width: 960px;
         margin: 0 auto;
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 32px 28px;
-        box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
-      }
-
-      .brand-row {
+        padding: 12px 20px;
         display: flex;
         align-items: center;
-        gap: 10px;
-        margin-bottom: 14px;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
       }
 
-      .logo-dot {
-        width: 28px;
-        height: 28px;
-        border-radius: 8px;
-        background: var(--accent);
-        color: #ffffff;
+      .brand {
         display: inline-flex;
         align-items: center;
-        justify-content: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--text);
         font-weight: 700;
-        font-size: 13px;
-        letter-spacing: 0.02em;
+        font-size: 16px;
       }
 
-      .badge {
-        display: inline-block;
-        padding: 4px 10px;
-        border-radius: 999px;
-        background: var(--accent-soft);
-        color: var(--accent-soft-text);
-        font-size: 12px;
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 14px;
         font-weight: 600;
       }
 
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--saltwater);
+      }
+
+      .theme-btn {
+        padding: 8px 13px;
+        border-radius: 10px;
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
+        color: var(--text);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 28px 0 44px; }
+
+      .card {
+        width: 100%;
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-top: 3px solid var(--mint-border);
+        border-radius: 18px;
+        padding: 28px;
+      }
+
+      @media (max-width: 560px) {
+        .card { padding: 20px 18px; }
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        border: 1.5px solid var(--mint-border);
+        background: var(--mint-soft);
+        color: var(--text);
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      html:not(.dark) .badge {
+        color: var(--mint-text);
+      }
+
       h1 {
-        margin: 0 0 8px;
-        font-size: 24px;
+        margin: 0 0 6px;
+        font-size: 23px;
         line-height: 1.25;
-        letter-spacing: -0.01em;
+        letter-spacing: -0.015em;
       }
 
       .subtitle {
-        margin: 0 0 22px;
+        margin: 0 0 20px;
+        font-size: 14.5px;
         color: var(--muted);
-        font-size: 14px;
       }
 
       .options {
@@ -117,76 +183,67 @@
         margin-bottom: 18px;
       }
 
-      .option-btn {
-        width: 100%;
-        text-align: left;
+      .option {
         display: flex;
         align-items: center;
         gap: 12px;
         padding: 12px 14px;
         border-radius: 10px;
-        border: 1px solid var(--border);
-        background: var(--card);
-        color: var(--text);
-        font-size: 14px;
-        font-weight: 500;
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
         cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
         transition: border-color 0.15s ease, background-color 0.15s ease;
       }
 
-      .option-btn:hover {
-        border-color: var(--accent);
-        background: var(--surface);
+      .option:hover {
+        border-color: var(--saltwater);
       }
 
-      .option-btn.selected {
-        border-color: var(--accent);
-        background: var(--accent-soft);
-        color: var(--accent-soft-text);
-      }
-
-      .radio-dot {
-        width: 16px;
-        height: 16px;
-        border-radius: 999px;
-        border: 2px solid var(--border);
+      .option input[type='radio'] {
+        width: 17px;
+        height: 17px;
+        accent-color: #257985;
+        cursor: pointer;
         flex-shrink: 0;
-        display: inline-block;
-        position: relative;
       }
 
-      .option-btn.selected .radio-dot {
-        border-color: var(--accent);
-        background: var(--accent);
-        box-shadow: inset 0 0 0 3px var(--card);
+      html.dark .option input[type='radio'] {
+        accent-color: #a3e4df;
       }
 
       label.field-label {
         display: block;
         font-size: 13px;
-        font-weight: 600;
+        font-weight: 700;
         margin-bottom: 6px;
         color: var(--text);
       }
 
-      textarea {
+      textarea,
+      input[type='email'] {
         width: 100%;
-        min-height: 92px;
         padding: 10px 12px;
         border-radius: 10px;
-        border: 1px solid var(--border);
-        background: var(--bg);
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
         color: var(--text);
         font: inherit;
         font-size: 14px;
-        resize: vertical;
-        margin-bottom: 18px;
+        margin-bottom: 14px;
       }
 
-      textarea:focus {
-        outline: 2px solid var(--accent);
+      textarea {
+        min-height: 92px;
+        resize: vertical;
+      }
+
+      textarea:focus,
+      input[type='email']:focus {
+        outline: 2px solid var(--mint-border);
         outline-offset: 1px;
-        border-color: var(--accent);
+        border-color: var(--mint-border);
       }
 
       .actions {
@@ -199,17 +256,29 @@
       .btn-primary {
         padding: 11px 18px;
         border-radius: 10px;
-        border: none;
-        background: var(--accent);
+        border: 1.5px solid #1d616b;
+        background: #257985;
         color: #ffffff;
         font: inherit;
         font-size: 14px;
-        font-weight: 600;
+        font-weight: 700;
         cursor: pointer;
+        box-shadow: 0 3px 10px rgba(37, 121, 133, 0.28);
       }
 
       .btn-primary:hover {
-        background: var(--accent-hover);
+        background: #1d616b;
+      }
+
+      html.dark .btn-primary {
+        background: #a3e4df;
+        border-color: #b8ede9;
+        color: #082429;
+        box-shadow: 0 2px 14px rgba(163, 228, 223, 0.28);
+      }
+
+      html.dark .btn-primary:hover {
+        background: #b8ede9;
       }
 
       .btn-secondary {
@@ -218,205 +287,267 @@
         justify-content: center;
         padding: 10px 15px;
         border-radius: 10px;
-        border: 1px solid var(--border);
-        background: var(--card);
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface);
         color: var(--text);
         font: inherit;
         font-size: 14px;
-        font-weight: 500;
+        font-weight: 600;
         text-decoration: none;
         cursor: pointer;
       }
 
       .btn-secondary:hover {
-        background: var(--surface);
+        border-color: var(--saltwater);
       }
 
       .error-msg {
         margin: 0 0 12px;
         font-size: 13px;
-        font-weight: 500;
-        color: var(--danger-text);
+        font-weight: 600;
+        color: var(--danger);
         display: none;
       }
 
-      .error-msg.visible {
-        display: block;
-      }
+      .error-msg.visible { display: block; }
 
       .status-box {
         margin-top: 18px;
-        padding: 14px 16px;
-        border-radius: 10px;
-        border: 1px solid var(--success);
-        background: var(--success-soft);
-        color: var(--success-text);
-        font-size: 13px;
+        padding: 16px;
+        border-radius: 12px;
+        border: 1.5px solid var(--mint-border);
+        background: var(--mint-soft);
+        color: var(--text);
+        font-size: 13.5px;
         display: none;
       }
 
-      .status-box.visible {
-        display: block;
+      html:not(.dark) .status-box {
+        color: var(--mint-text);
       }
 
+      .status-box.visible { display: block; }
+
       .status-actions {
-        margin-top: 10px;
+        margin-top: 12px;
         display: flex;
         flex-wrap: wrap;
-        gap: 8px;
+        gap: 10px;
         align-items: center;
       }
 
       .copy-btn {
-        padding: 6px 12px;
+        padding: 7px 12px;
         border-radius: 8px;
-        border: 1px solid var(--success);
-        background: var(--card);
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface);
         color: var(--text);
         font: inherit;
-        font-size: 12px;
-        font-weight: 600;
+        font-size: 12.5px;
+        font-weight: 700;
         cursor: pointer;
       }
 
-      .footer {
-        margin-top: 24px;
+      .card-footer {
+        margin-top: 22px;
         padding-top: 16px;
-        border-top: 1px solid var(--border-subtle);
+        border-top: 1.5px solid var(--border);
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         gap: 10px;
-        font-size: 12px;
+        font-size: 12.5px;
         color: var(--muted);
       }
 
-      .footer a {
-        color: var(--accent);
+      .card-footer a {
+        color: var(--saltwater);
+        font-weight: 600;
         text-decoration: none;
-        font-weight: 500;
       }
 
-      .footer a:hover {
+      .card-footer a:hover {
         text-decoration: underline;
       }
     </style>
   </head>
   <body>
-    <main>
-      <div class="brand-row">
-        <span class="logo-dot" aria-hidden="true">SRT</span>
-        <span class="badge">SRT Subtitle Translator · Quick 1-Click Survey</span>
+    <header>
+      <div class="nav">
+        <a class="brand" href="./">
+          <svg viewBox="0 0 36 36" width="30" height="30" aria-hidden="true">
+            <rect width="36" height="36" rx="9" fill="#257985" />
+            <rect x="5.5" y="8.5" width="20" height="7" rx="3.5" fill="#FFFFFF" />
+            <rect x="10.5" y="20.5" width="20" height="7" rx="3.5" fill="#A3E4DF" />
+          </svg>
+          <span>SRT Subtitle Translator</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./">Website</a>
+          <a href="./privacy.html">Privacy</a>
+          <a class="active" href="./uninstall.html">Feedback</a>
+          <a href="https://webutilitystudio.github.io/" target="_blank" rel="noopener noreferrer">WebUtilityStudio</a>
+          <a href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle light or dark theme">
+            Dark / Light
+          </button>
+        </nav>
       </div>
+    </header>
 
-      <h1>Why did you uninstall SRT Subtitle Translator?</h1>
-      <p class="subtitle">
-        Sorry to see you go. Pick one reason below to help us fix bugs and make the extension faster and more accurate (100% optional, no tracking).
-      </p>
+    <main class="container">
+      <div class="card">
+        <span class="badge">WebUtilityStudio · Support &amp; Exit Feedback</span>
+        <h1>Share Feedback or Tell Us Why You Uninstalled</h1>
+        <p class="subtitle">
+          Quick, zero-tracking form — your note directly improves subtitle parsing, caption detection, and translation speed.
+        </p>
 
-      <form id="uninstall-form" novalidate>
-        <div class="options" role="radiogroup" aria-label="Uninstall reason">
-          <button type="button" class="option-btn" data-reason="Didn't work on my video site" role="radio" aria-checked="false">
-            <span class="radio-dot" aria-hidden="true"></span>
-            <span>Didn't work on my video site</span>
-          </button>
-          <button type="button" class="option-btn" data-reason="Translation quality" role="radio" aria-checked="false">
-            <span class="radio-dot" aria-hidden="true"></span>
-            <span>Translation quality wasn't what I expected</span>
-          </button>
-          <button type="button" class="option-btn" data-reason="Missing a feature" role="radio" aria-checked="false">
-            <span class="radio-dot" aria-hidden="true"></span>
-            <span>Missing a feature I needed</span>
-          </button>
-          <button type="button" class="option-btn" data-reason="Needed it only once" role="radio" aria-checked="false">
-            <span class="radio-dot" aria-hidden="true"></span>
-            <span>I only needed it once</span>
-          </button>
-          <button type="button" class="option-btn" data-reason="Other" role="radio" aria-checked="false">
-            <span class="radio-dot" aria-hidden="true"></span>
-            <span>Other</span>
-          </button>
-        </div>
+        <form id="uninstall-form" novalidate>
+          <div class="options" role="radiogroup" aria-label="Feedback reason">
+            <label class="option">
+              <input type="radio" name="reason" value="Missing format or export feature" />
+              <span>Needed a subtitle format or export option not included yet</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="reason" value="Caption extraction issue" />
+              <span>Couldn't detect video captions on a page or site</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="reason" value="Translation quality or speed" />
+              <span>Translation quality, formatting tags, or speed needs improvement</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="reason" value="UI bug or layout issue" />
+              <span>Encountered a UI issue or bug</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="reason" value="Only needed it once" />
+              <span>I only needed it for a quick one-time task</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="reason" value="General feedback or feature idea" />
+              <span>General support question or feature idea</span>
+            </label>
+          </div>
 
-        <label class="field-label" for="comment">Optional details (site URL, subtitle format, or feature request)</label>
-        <textarea
-          id="comment"
-          name="comment"
-          placeholder="Example: Couldn't extract captions on example.com, or wanted batch .ass export..."
-        ></textarea>
+          <label class="field-label" for="comment">
+            Additional details (optional — site URL, subtitle format, or feature request)
+          </label>
+          <textarea
+            id="comment"
+            name="comment"
+            placeholder="Example: Couldn't extract captions on example.com, or wanted custom font style in .ass export..."
+          ></textarea>
 
-        <p id="error-msg" class="error-msg" role="alert">Please select a reason above or write a short note before sending.</p>
+          <label class="field-label" for="reply-email">
+            Your email (optional — only if you want a direct reply)
+          </label>
+          <input
+            id="reply-email"
+            name="replyEmail"
+            type="email"
+            placeholder="you@example.com (optional)"
+          />
 
-        <div class="actions">
-          <button type="submit" class="btn-primary">Send Feedback via Email</button>
-          <a
-            class="btn-secondary"
-            href="https://forms.gle/5cNPYt1mq9QMNvqy5"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Submit via Anonymous Form
-          </a>
-        </div>
-      </form>
+          <p id="error-msg" class="error-msg" role="alert">
+            Please pick a reason above or write a brief comment before sending.
+          </p>
 
-      <div id="status-box" class="status-box" aria-live="polite">
-        <strong>Thank you for your feedback!</strong> Your email app should open addressed to
-        <code>srtsub.app@gmail.com</code>. If no email app opened, you can copy your feedback or use the anonymous Google Form above.
-        <div class="status-actions">
-          <button type="button" id="copy-btn" class="copy-btn">Copy Feedback Text</button>
-          <span id="copy-confirm"></span>
-        </div>
-      </div>
+          <div class="actions">
+            <button type="submit" class="btn-primary">Send Feedback via Email</button>
+            <a
+              class="btn-secondary"
+              href="https://forms.gle/5cNPYt1mq9QMNvqy5"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Submit via Anonymous Google Form
+            </a>
+          </div>
+        </form>
 
-      <div class="footer">
-        <span>Zero tracking · Static page</span>
-        <div>
-          <a href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce" target="_blank" rel="noopener noreferrer">Reinstall Extension</a>
-          &nbsp;·&nbsp;
-          <a href="https://github.com/SubtitleToolsStudio/srt-subtitle-translator-privacy/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <section id="status-box" class="status-box" aria-live="polite">
+          <strong>Feedback prepared!</strong> Your email app should open addressed to
+          <code>srtsub.app@gmail.com</code>. If your device has no default mail client, copy the message below or open our anonymous Google Form.
+          <div class="status-actions">
+            <button type="button" id="copy-btn" class="copy-btn">Copy Feedback Text</button>
+            <a
+              class="copy-btn"
+              style="text-decoration: none;"
+              href="https://forms.gle/5cNPYt1mq9QMNvqy5"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Google Form ↗
+            </a>
+            <span id="copy-confirm"></span>
+          </div>
+        </section>
+
+        <div class="card-footer">
+          <span>Zero cookies · Static GitHub Page</span>
+          <div>
+            <a href="./">Overview</a>
+            &nbsp;·&nbsp;
+            <a href="./privacy.html">Privacy Policy</a>
+            &nbsp;·&nbsp;
+            <a href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+            &nbsp;·&nbsp;
+            <a href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA" target="_blank" rel="noopener noreferrer">YouTube</a>
+            &nbsp;·&nbsp;
+            <a href="https://webutilitystudio.github.io/">WebUtilityStudio</a>
+          </div>
         </div>
       </div>
     </main>
 
     <script>
       (function () {
-        var optionButtons = Array.prototype.slice.call(document.querySelectorAll('.option-btn'));
+        var btn = document.getElementById('theme-toggle');
+        if (btn) {
+          function syncLabel() {
+            btn.textContent = document.documentElement.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+          }
+          syncLabel();
+          btn.addEventListener('click', function () {
+            var isDark = document.documentElement.classList.toggle('dark');
+            syncLabel();
+            try {
+              localStorage.setItem('wus-site-theme', isDark ? 'dark' : 'light');
+            } catch (e) {}
+          });
+        }
+
         var form = document.getElementById('uninstall-form');
         var commentEl = document.getElementById('comment');
+        var emailEl = document.getElementById('reply-email');
         var errorEl = document.getElementById('error-msg');
         var statusEl = document.getElementById('status-box');
         var copyBtn = document.getElementById('copy-btn');
         var copyConfirm = document.getElementById('copy-confirm');
-        var selectedReason = '';
         var lastBody = '';
-
-        optionButtons.forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            selectedReason = btn.getAttribute('data-reason') || '';
-            optionButtons.forEach(function (other) {
-              var isSelected = other === btn;
-              other.classList.toggle('selected', isSelected);
-              other.setAttribute('aria-checked', isSelected ? 'true' : 'false');
-            });
-            errorEl.classList.remove('visible');
-          });
-        });
 
         form.addEventListener('submit', function (event) {
           event.preventDefault();
+          var checked = form.querySelector('input[name="reason"]:checked');
+          var reason = checked ? checked.value : '';
           var comment = (commentEl.value || '').trim();
-          if (!selectedReason && !comment) {
+          var email = (emailEl.value || '').trim();
+
+          if (!reason && !comment) {
             errorEl.classList.add('visible');
             return;
           }
           errorEl.classList.remove('visible');
 
-          var reason = selectedReason || 'Other';
-          var subject = 'SRT Subtitle Translator Uninstall Feedback: ' + reason;
+          var finalReason = reason || 'General feedback';
+          var subject = 'SRT Subtitle Translator Feedback (v1.1.0): ' + finalReason;
           lastBody =
-            'Reason: ' + reason + '\n' +
+            'Reason: ' + finalReason + '\n' +
             'Details: ' + (comment || '(none)') + '\n' +
+            'Reply Email: ' + (email || '(not provided)') + '\n' +
             'Extension ID: ickgeddgohknjefmfmaiifjkigeghhce\n';
 
           statusEl.classList.add('visible');

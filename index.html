@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SRT Subtitle Translator — Local Chrome Side Panel Subtitle &amp; Caption Translator</title>
+    <meta
+      name="description"
+      content="100% local Manifest V3 Chrome Side Panel extension by WebUtilityStudio for translating .srt, .vtt, and .ass subtitle files and YouTube/HTML5 video captions in 57 languages with timing sync and bilingual export."
+    />
+    <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WebUtilityStudio" />
+    <meta property="og:title" content="SRT Subtitle Translator — 100% Local Chrome Side Panel Translator" />
+    <meta
+      property="og:description"
+      content="Translate .srt, .vtt, .ass files and active-tab video captions with +-0.5s timing sync, bilingual export, and zero tracking."
+    />
+    <meta property="og:url" content="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SRT Subtitle Translator — WebUtilityStudio" />
+    <meta
+      name="twitter:description"
+      content="Instant local translator for .srt, .vtt, .ass subtitle files and active-tab video captions with timing sync and bilingual export."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23257985'/%3E%3Crect x='5.5' y='8.5' width='20' height='7' rx='3.5' fill='%23FFFFFF'/%3E%3Crect x='10.5' y='20.5' width='20' height='7' rx='3.5' fill='%23A3E4DF'/%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "SRT Subtitle Translator",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Chrome, Edge, Brave",
+            "softwareVersion": "1.1.0",
+            "url": "https://webutilitystudio.github.io/srt-subtitle-translator-privacy/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce",
+            "sameAs": [
+              "https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce",
+              "https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA"
+            ],
+            "description": "100% local Manifest V3 Chrome Side Panel extension for translating .srt, .vtt, and .ass subtitle files and active-tab video captions with +-0.5s timing sync and bilingual export.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "WebUtilityStudio",
+              "url": "https://webutilitystudio.github.io/"
+            },
+            "featureList": [
+              "Translate .srt, .vtt, .ass, and .ssa subtitle files",
+              "Extract and translate YouTube and HTML5 active-tab video captions",
+              "Batch translation queue up to 10 files at once",
+              "57 target languages and 54 Chrome Web Store UI locales",
+              "Inline cue editing and +-0.5s timing synchronization",
+              "Export SRT, Bilingual SRT, ASS, VTT, TXT, and Multi-Language Packs"
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to translate subtitles with SRT Subtitle Translator",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Install and open the Chrome Side Panel",
+                "text": "Install SRT Subtitle Translator from the Chrome Web Store, pin it to your toolbar, and click the icon to open the persistent Side Panel."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Load subtitle files or extract video captions",
+                "text": "Drop up to 10 .srt, .vtt, or .ass files into the Files tab, or open Video Captions on a YouTube/HTML5 video tab and click Get Video Captions."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Translate, fine-tune timings, and export",
+                "text": "Pick a target language, click Translate, adjust timings by +-0.5s or edit inline, and export SRT, Bilingual SRT, ASS, VTT, TXT, or Multi-Language Packs."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which subtitle formats are supported?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "SRT Subtitle Translator parses and exports .srt (SubRip), .vtt (WebVTT), and .ass / .ssa (SubStation Alpha) files while keeping cue numbers, timestamps, and formatting tags intact, plus Bilingual SRT and .txt."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my subtitle files stored on any developer server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Parsing, editing, timing shifts, settings, and exports run 100% locally in Chrome with zero developer backend servers, analytics, or telemetry."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can it extract and translate captions from YouTube or HTML5 videos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Open the Video Captions tab in the Side Panel on a YouTube or HTML5 video page, click Get Video Captions, load any available track, and translate or download it in one click."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wus-site-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #eff3f4;
+        --surface: #ffffff;
+        --surface-alt: #e4ecee;
+        --border: #bac7cc;
+        --border-strong: #88999f;
+        --text: #0d1b1e;
+        --muted: #384c52;
+        --saltwater: #257985;
+        --saltwater-hover: #1d616b;
+        --mint: #a3e4df;
+        --mint-soft: #b8ede9;
+        --mint-border: #4fa8a2;
+        --mint-text: #082429;
+      }
+
+      html.dark {
+        color-scheme: dark;
+        --bg: #0d1214;
+        --surface: #171f22;
+        --surface-alt: #212c30;
+        --border: #38474d;
+        --border-strong: #52666e;
+        --text: #f4f8f9;
+        --muted: #cbd5d8;
+        --saltwater: #a3e4df;
+        --saltwater-hover: #b8ede9;
+        --mint: #a3e4df;
+        --mint-soft: #1d2b30;
+        --mint-border: #a3e4df;
+        --mint-text: #082429;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.58;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .container { max-width: 1020px; width: 100%; margin: 0 auto; padding: 0 20px; }
+
+      header {
+        background: var(--surface);
+        border-bottom: 1.5px solid var(--border);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        min-height: 66px;
+        padding: 12px 0;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 700;
+        font-size: 16.5px;
+        letter-spacing: -0.015em;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--saltwater);
+      }
+
+      .theme-btn {
+        padding: 8px 13px;
+        border-radius: 10px;
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
+        color: var(--text);
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .theme-btn:hover {
+        border-color: var(--saltwater);
+      }
+
+      main { flex: 1; padding: 36px 0 56px; }
+
+      .hero {
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-top: 3px solid var(--mint-border);
+        border-radius: 20px;
+        padding: 34px 30px;
+        margin-bottom: 28px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 12px;
+        border-radius: 999px;
+        border: 1.5px solid var(--mint-border);
+        background: var(--mint-soft);
+        color: var(--text);
+        font-size: 12.5px;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+
+      html:not(.dark) .pill {
+        color: var(--mint-text);
+      }
+
+      .pill-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #257985;
+      }
+
+      html.dark .pill-dot {
+        background: #a3e4df;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(28px, 4.2vw, 40px);
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+      }
+
+      .lead {
+        margin: 0 0 22px;
+        max-width: 720px;
+        font-size: 16.5px;
+        color: var(--muted);
+      }
+
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 20px;
+        border-radius: 11px;
+        font-size: 15px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1.5px solid transparent;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+      }
+
+      .btn-primary {
+        background: #257985;
+        border-color: #1d616b;
+        color: #ffffff;
+        box-shadow: 0 3px 10px rgba(37, 121, 133, 0.28);
+      }
+
+      .btn-primary:hover {
+        background: #1d616b;
+      }
+
+      html.dark .btn-primary {
+        background: #a3e4df;
+        border-color: #b8ede9;
+        color: #082429;
+        box-shadow: 0 2px 14px rgba(163, 228, 223, 0.3);
+      }
+
+      html.dark .btn-primary:hover {
+        background: #b8ede9;
+      }
+
+      .btn-secondary {
+        background: var(--surface-alt);
+        border-color: var(--border-strong);
+        color: var(--text);
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--saltwater);
+      }
+
+      .section-title {
+        margin: 30px 0 14px;
+        font-size: 22px;
+        letter-spacing: -0.015em;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      @media (max-width: 820px) {
+        .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+
+      @media (max-width: 620px) {
+        .grid-3, .grid-2 { grid-template-columns: 1fr; }
+        .hero { padding: 24px 20px; }
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 16.5px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .card p {
+        margin: 0;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+
+      .pro-badge {
+        display: inline-block;
+        padding: 2px 7px;
+        border-radius: 5px;
+        border: 1px solid #4fa8a2;
+        background: #a3e4df;
+        color: #082429;
+        font-size: 10.5px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+      }
+
+      .step-num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 26px;
+        border-radius: 7px;
+        background: #257985;
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+
+      html.dark .step-num {
+        background: #a3e4df;
+        color: #082429;
+      }
+
+      .faq-item {
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-bottom: 12px;
+      }
+
+      .faq-item h3 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+
+      .faq-item p {
+        margin: 0;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+
+      footer {
+        background: var(--surface);
+        border-top: 1.5px solid var(--border);
+        padding: 22px 0;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+
+      .footer-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      footer a {
+        color: var(--saltwater);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="./">
+          <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+            <rect width="36" height="36" rx="9" fill="#257985" />
+            <rect x="5.5" y="8.5" width="20" height="7" rx="3.5" fill="#FFFFFF" />
+            <rect x="10.5" y="20.5" width="20" height="7" rx="3.5" fill="#A3E4DF" />
+          </svg>
+          <span>SRT Subtitle Translator</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="active" href="./">Website</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./uninstall.html">Feedback</a>
+          <a href="https://webutilitystudio.github.io/" target="_blank" rel="noopener noreferrer">WebUtilityStudio</a>
+          <a href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle light or dark theme">
+            Dark / Light
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span>v1.1.0 · 100% Local · Manifest V3 · Zero Tracking</span>
+        </span>
+        <h1>Translate .SRT, .VTT &amp; .ASS Subtitles Directly in Chrome Side Panel</h1>
+        <p class="lead">
+          Translate subtitle files and live YouTube or HTML5 video captions across 57 languages while preserving timestamps, cue indexes, and formatting tags — with zero heavy local models, zero CDNs, and zero tracking.
+        </p>
+        <div class="cta-row">
+          <a
+            class="btn btn-primary"
+            href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Add to Chrome — Free
+          </a>
+          <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+          <a
+            class="btn btn-secondary"
+            href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            YouTube Tutorials
+          </a>
+        </div>
+      </section>
+
+      <h2 class="section-title">Core Capabilities</h2>
+      <section class="grid-3" aria-label="Key Features">
+        <article class="card">
+          <h3>.SRT, .VTT &amp; .ASS Support</h3>
+          <p>Drag &amp; drop up to 10 subtitle files at once while preserving cue indexes, exact timecodes, and HTML or SSA styling tags.</p>
+        </article>
+        <article class="card">
+          <h3>YouTube &amp; HTML5 Captions</h3>
+          <p>Open any YouTube or HTML5 video tab with captions and extract available tracks in one click without leaving your video.</p>
+        </article>
+        <article class="card">
+          <h3>Bilingual SRT <span class="pro-badge">PRO</span></h3>
+          <p>Review subtitles side-by-side in Bilingual mode and export dual-language .srt files with configurable top/bottom line order.</p>
+        </article>
+        <article class="card">
+          <h3>±0.5s Timing Sync &amp; Inline Edit</h3>
+          <p>Click any cue to edit text inline, filter cues by keyword, or shift subtitle timings forward and backward by ±0.5 seconds.</p>
+        </article>
+        <article class="card">
+          <h3>Multi-Language Pack <span class="pro-badge">PRO</span></h3>
+          <p>Select 2–10 target languages (or use the Top EU preset) to translate and export multiple subtitle files in one batch.</p>
+        </article>
+        <article class="card">
+          <h3>57 Languages · Zero Tracking</h3>
+          <p>Localized in all 54 Chrome Web Store languages. All parsing, editing, settings, and API keys stay strictly on your device.</p>
+        </article>
+      </section>
+
+      <h2 class="section-title">How It Works in 3 Steps</h2>
+      <section class="grid-3" aria-label="How to use">
+        <article class="card">
+          <h3><span class="step-num">1</span> Pin to Toolbar</h3>
+          <p>Install from Chrome Web Store and click the toolbar icon on any tab to open the lightweight Side Panel.</p>
+        </article>
+        <article class="card">
+          <h3><span class="step-num">2</span> Load Files or Captions</h3>
+          <p>Drop .srt, .vtt, or .ass files into the Files tab, or switch to Video Captions and click Get Video Captions.</p>
+        </article>
+        <article class="card">
+          <h3><span class="step-num">3</span> Translate &amp; Export</h3>
+          <p>Select source and target languages, click Translate, optionally shift ±0.5s, and download SRT, Bilingual SRT, ASS, VTT, or TXT.</p>
+        </article>
+      </section>
+
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <section aria-label="FAQ">
+        <article class="faq-item">
+          <h3>Which subtitle file formats can I import and export?</h3>
+          <p>You can drop <code>.srt</code>, <code>.vtt</code> (WebVTT), and <code>.ass</code> / <code>.ssa</code> files, and export translated subtitles as <code>.srt</code>, <strong>Bilingual SRT</strong>, <code>.ass</code>, <code>.vtt</code>, or plain <code>.txt</code>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Does SRT Subtitle Translator upload my files to a developer server?</h3>
+          <p>No. The extension has no developer backend, account system, cookies, or telemetry trackers. Standard mode prefers Chrome's on-device AI when supported, and optional custom API keys (Gemini, Groq, OpenAI, DeepL) stay strictly in <code>chrome.storage.local</code>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Where can I report a bug or request a feature?</h3>
+          <p>Use our <a href="./uninstall.html" style="color: var(--saltwater); font-weight: 600;">Feedback &amp; Support page</a> or submit an anonymous note directly via our support form.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <span>&copy; 2026 WebUtilityStudio · v1.1.0 · 100% Local · Manifest V3 · Zero Tracking</span>
+        <div class="footer-links">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./uninstall.html">Feedback</a>
+          <a href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce/reviews" target="_blank" rel="noopener noreferrer">Rate ★</a>
+          <a href="https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://webutilitystudio.github.io/">More Tools</a>
+          <a href="./llms.txt">llms.txt</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function syncLabel() {
+          btn.textContent = document.documentElement.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+        }
+        syncLabel();
+        btn.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          syncLabel();
+          try {
+            localStorage.setItem('wus-site-theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+        });
+      })();
+    </script>
+  </body>
+</html>
