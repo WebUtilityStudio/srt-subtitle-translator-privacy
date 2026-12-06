@@ -6,7 +6,7 @@
     <title>SRT Subtitle Translator — Local Chrome Side Panel Subtitle &amp; Caption Translator</title>
     <meta
       name="description"
-      content="100% local Manifest V3 Chrome Side Panel extension by WebUtilityStudio for translating .srt, .vtt, and .ass subtitle files and YouTube/HTML5 video captions in 57 languages with timing sync and bilingual export."
+      content="100% local Manifest V3 Chrome Side Panel extension by WebUtilityStudio for translating .srt, .vtt, and .ass subtitle files and YouTube/HTML5 video captions in 57 translation languages (54 UI languages) with timing sync and bilingual export."
     />
     <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/" />
     <meta property="og:type" content="website" />
@@ -37,7 +37,6 @@
             "name": "SRT Subtitle Translator",
             "applicationCategory": "BrowserApplication",
             "operatingSystem": "Chrome, Edge, Brave",
-            "softwareVersion": "1.1.0",
             "url": "https://webutilitystudio.github.io/srt-subtitle-translator-privacy/",
             "downloadUrl": "https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce",
             "sameAs": [
@@ -45,6 +44,9 @@
               "https://www.youtube.com/watch?v=drgYxMRq8LQ",
               "https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA"
             ],
+            "subjectOf": {
+              "@id": "https://www.youtube.com/watch?v=drgYxMRq8LQ"
+            },
             "description": "100% local Manifest V3 Chrome Side Panel extension for translating .srt, .vtt, and .ass subtitle files and active-tab video captions with +-0.5s timing sync and bilingual export.",
             "offers": {
               "@type": "Offer",
@@ -60,10 +62,25 @@
               "Translate .srt, .vtt, .ass, and .ssa subtitle files",
               "Extract and translate YouTube and HTML5 active-tab video captions",
               "Batch translation queue up to 10 files at once",
-              "57 target languages and 54 Chrome Web Store UI locales",
+              "57 translation languages and 54 UI languages",
               "Inline cue editing and +-0.5s timing synchronization",
               "Export SRT, Bilingual SRT, ASS, VTT, TXT, and Multi-Language Packs"
             ]
+          },
+          {
+            "@type": "VideoObject",
+            "@id": "https://www.youtube.com/watch?v=drgYxMRq8LQ",
+            "name": "SRT Subtitle Translator — Chrome Extension Demo",
+            "description": "Official demo video of SRT Subtitle Translator Chrome Side Panel extension by WebUtilityStudio.",
+            "thumbnailUrl": "https://img.youtube.com/vi/drgYxMRq8LQ/maxresdefault.jpg",
+            "uploadDate": "2026-12-06T00:00:00Z",
+            "contentUrl": "https://www.youtube.com/watch?v=drgYxMRq8LQ",
+            "embedUrl": "https://www.youtube.com/embed/drgYxMRq8LQ",
+            "publisher": {
+              "@type": "Organization",
+              "name": "WebUtilityStudio",
+              "url": "https://webutilitystudio.github.io/"
+            }
           },
           {
             "@type": "HowTo",
@@ -505,11 +522,11 @@
       <section class="hero">
         <span class="pill">
           <span class="pill-dot" aria-hidden="true"></span>
-          <span>v1.1.0 · 100% Local · Manifest V3 · Zero Tracking</span>
+          <span>100% Local · Manifest V3 · Zero Tracking</span>
         </span>
         <h1>Translate .SRT, .VTT &amp; .ASS Subtitles Directly in Chrome Side Panel</h1>
         <p class="lead">
-          Translate subtitle files and live YouTube or HTML5 video captions across 57 languages while preserving timestamps, cue indexes, and formatting tags — with zero heavy local models, zero CDNs, and zero tracking.
+          Translate subtitle files and live YouTube or HTML5 video captions across 57 translation languages (54 UI languages) while preserving timestamps, cue indexes, and formatting tags — with zero heavy local models, zero CDNs, and zero tracking.
         </p>
         <div class="cta-row">
           <a
@@ -563,8 +580,8 @@
           <p>Select 2–10 target languages (or use the Top EU preset) to translate and export multiple subtitle files in one batch.</p>
         </article>
         <article class="card">
-          <h3>57 Languages · Zero Tracking</h3>
-          <p>Localized in all 54 Chrome Web Store languages. All parsing, editing, settings, and API keys stay strictly on your device.</p>
+          <h3>57 Translation Languages · 54 UI Languages</h3>
+          <p>Translate subtitles across 57 target languages with an interface localized in 54 UI languages. All parsing, editing, settings, and API keys stay strictly on your device.</p>
         </article>
       </section>
 
@@ -603,7 +620,7 @@
 
     <footer>
       <div class="container footer-row">
-        <span>&copy; 2026 WebUtilityStudio · v1.1.0 · 100% Local · Manifest V3 · Zero Tracking</span>
+        <span>&copy; 2026 WebUtilityStudio · 100% Local · Manifest V3 · Zero Tracking</span>
         <div class="footer-links">
           <a href="./privacy.html">Privacy Policy</a>
           <a href="./uninstall.html">Feedback</a>

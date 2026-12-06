@@ -1,7 +1,6 @@
 # Privacy Policy for SRT Subtitle Translator
 
 **Effective Date:** December 6, 2026  
-**Extension Version:** 1.1.0  
 
 > **Summary:** SRT Subtitle Translator does **not** operate any developer backend server, does **not** require account registration, and does **not** collect, store, track, or sell your personal data, subtitle files, API keys, or browsing history.
 
