@@ -27,5 +27,5 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 - Chrome Web Store: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce
 - Chrome Web Store Reviews: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce/reviews
 - Product Demo Video (YouTube): https://www.youtube.com/watch?v=drgYxMRq8LQ
-- YouTube Channel: https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA
+- YouTube Channel: https://www.youtube.com/@webutilitystudio
 - WebUtilityStudio: https://webutilitystudio.github.io/
