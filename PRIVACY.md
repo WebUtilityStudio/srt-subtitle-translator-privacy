@@ -38,7 +38,7 @@ The use of information received from Google APIs and browser permissions by SRT 
 
 ## 7. Optional Feedback & Uninstall Survey
 
-If you choose to submit optional uninstall feedback or in-app feedback via our public Google Form (<https://forms.gle/5cNPYt1mq9QMNvqy5>), participation is completely voluntary, does not require signing into a Google account, and does not collect email addresses automatically.
+If you choose to submit optional uninstall feedback or in-app feedback via our [Feedback & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html), participation is completely voluntary and does not collect personal data or email addresses automatically.
 
 ## 8. Changes to This Policy
 
@@ -46,4 +46,4 @@ We may update this Privacy Policy as the extension evolves. Any updates will be 
 
 ## 9. Contact
 
-If you have questions about this Privacy Policy or data handling in SRT Subtitle Translator, please reach out via our feedback & support form at <https://forms.gle/5cNPYt1mq9QMNvqy5> or via the Chrome Web Store support tab for this extension.
+If you have questions about this Privacy Policy or data handling in SRT Subtitle Translator, please reach out via our [Feedback & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html) or via the Chrome Web Store support tab for this extension.

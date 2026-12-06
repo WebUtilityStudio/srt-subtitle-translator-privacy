@@ -9,7 +9,7 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 - **Persistent Side Panel UI (`sidePanel`)**: Opens alongside YouTube or any HTML5 video page and stays open while you navigate.
 - **Batch File Queue (Up to 10 Files)**: Drag & drop `.srt`, `.vtt` (WebVTT), and `.ass` / `.ssa` (SubStation Alpha) files while keeping cue numbers, timestamps, and HTML/SSA formatting tags intact.
 - **YouTube & HTML5 Active-Tab Video Captions**: Extract closed captions from the currently active video tab and load tracks straight into the translator.
-- **57 Translation Languages & 54 UI Languages**: Translate subtitles across 57 target languages (covering regional variants like `English US/UK`, `Portuguese BR/PT`, `Spanish ES/LatAm`, `Chinese CN/TW`) with an extension interface localized in all 54 Chrome Web Store UI languages.
+- **54 Languages**: Translate subtitles and use the localized Chrome Web Store interface across 54 languages (covering regional variants like `English US/UK`, `Portuguese BR/PT`, `Spanish ES/LatAm`, `Chinese CN/TW`).
 - **Inline Editing & `±0.5s` Timing Synchronization**: Click any original or translated cue to edit inline, filter cues by keyword, or shift timestamps by `-0.5s`, `0.0s` reset, or `+0.5s`.
 - **Flexible Export Options**: Export `.srt`, **Bilingual SRT** (configurable Translation-on-top or Original-on-top line order), `.ass`, `.vtt`, `.txt`, and Multi-Language Packs (`2–10` languages).
 
@@ -29,4 +29,3 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 - Product Demo Video (YouTube): https://www.youtube.com/watch?v=drgYxMRq8LQ
 - YouTube Channel: https://www.youtube.com/channel/UCldIDpcExVdxWv-Wg-YnRtA
 - WebUtilityStudio: https://webutilitystudio.github.io/
-- Anonymous Google Form: https://forms.gle/5cNPYt1mq9QMNvqy5
