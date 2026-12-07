@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help, FAQ &amp; Contact Support — SRT Subtitle Translator | WebUtilityStudio</title>
+    <meta
+      name="description"
+      content="Help, frequently asked questions, troubleshooting tips, and direct support for SRT Subtitle Translator Chrome Side Panel extension by WebUtilityStudio."
+    />
+    <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WebUtilityStudio" />
+    <meta property="og:title" content="Help, FAQ &amp; Contact Support — SRT Subtitle Translator" />
+    <meta
+      property="og:description"
+      content="Answers to common questions, caption extraction troubleshooting, and feature request or bug report form for SRT Subtitle Translator."
+    />
+    <meta property="og:url" content="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23257985'/%3E%3Crect x='5.5' y='8.5' width='20' height='7' rx='3.5' fill='%23FFFFFF'/%3E%3Crect x='10.5' y='20.5' width='20' height='7' rx='3.5' fill='%23A3E4DF'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wus-site-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #eff3f4;
+        --surface: #ffffff;
+        --surface-alt: #e4ecee;
+        --border: #bac7cc;
+        --border-strong: #88999f;
+        --text: #0d1b1e;
+        --muted: #384c52;
+        --saltwater: #257985;
+        --saltwater-hover: #1d616b;
+        --mint-soft: #b8ede9;
+        --mint-border: #4fa8a2;
+        --mint-text: #082429;
+        --danger: #b91c1c;
+      }
+
+      html.dark {
+        color-scheme: dark;
+        --bg: #0d1214;
+        --surface: #171f22;
+        --surface-alt: #212c30;
+        --border: #38474d;
+        --border-strong: #52666e;
+        --text: #f4f8f9;
+        --muted: #cbd5d8;
+        --saltwater: #a3e4df;
+        --saltwater-hover: #b8ede9;
+        --mint-soft: #1d2b30;
+        --mint-border: #a3e4df;
+        --mint-text: #082429;
+        --danger: #f87171;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        background: var(--surface);
+        border-bottom: 1.5px solid var(--border);
+      }
+
+      .container { max-width: 880px; width: 100%; margin: 0 auto; padding: 0 20px; }
+
+      .nav {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 700;
+        font-size: 16.5px;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--saltwater);
+      }
+
+      .theme-btn {
+        padding: 8px 13px;
+        border-radius: 10px;
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
+        color: var(--text);
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      main {
+        flex: 1;
+        padding: 32px 20px 52px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 720px;
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-top: 3px solid var(--mint-border);
+        border-radius: 18px;
+        padding: 28px 26px;
+        box-shadow: 0 12px 32px rgba(8, 36, 41, 0.08);
+      }
+
+      @media (max-width: 600px) {
+        .card { padding: 22px 18px; }
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 11px;
+        border-radius: 999px;
+        background: var(--mint-soft);
+        border: 1.5px solid var(--mint-border);
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--mint-text);
+        margin-bottom: 12px;
+      }
+
+      html.dark .badge {
+        color: var(--text);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(23px, 3.6vw, 30px);
+        line-height: 1.22;
+        letter-spacing: -0.02em;
+      }
+
+      h2 {
+        margin: 0 0 14px;
+        font-size: 19px;
+        letter-spacing: -0.01em;
+      }
+
+      .subtitle {
+        margin: 0 0 20px;
+        font-size: 15px;
+        color: var(--muted);
+      }
+
+      .faq-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      details {
+        background: var(--surface-alt);
+        border: 1.5px solid var(--border);
+        border-radius: 12px;
+        padding: 13px 16px;
+      }
+
+      summary {
+        font-weight: 700;
+        font-size: 14.5px;
+        cursor: pointer;
+        list-style: none;
+        color: var(--text);
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      details[open] summary {
+        margin-bottom: 8px;
+        color: var(--saltwater);
+      }
+
+      details p {
+        margin: 0;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        padding: 2px 5px;
+        border-radius: 5px;
+        background: var(--surface);
+        color: var(--text);
+      }
+
+      .options {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin: 14px 0 18px;
+      }
+
+      @media (max-width: 600px) {
+        .options { grid-template-columns: 1fr; }
+      }
+
+      .option {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 11px 13px;
+        border-radius: 12px;
+        border: 1.5px solid var(--border);
+        background: var(--surface-alt);
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        transition: border-color 0.15s ease, background 0.15s ease;
+      }
+
+      .option:hover { border-color: var(--mint-border); }
+
+      .option input[type='radio'] {
+        width: 17px;
+        height: 17px;
+        accent-color: #257985;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      label.field-label {
+        display: block;
+        font-size: 13.5px;
+        font-weight: 700;
+        margin: 14px 0 6px;
+        color: var(--text);
+      }
+
+      textarea,
+      input[type='email'] {
+        width: 100%;
+        padding: 11px 13px;
+        border-radius: 11px;
+        border: 1.5px solid var(--border-strong);
+        background: var(--surface-alt);
+        color: var(--text);
+        font: inherit;
+        font-size: 14px;
+      }
+
+      textarea {
+        min-height: 104px;
+        resize: vertical;
+      }
+
+      textarea:focus,
+      input[type='email']:focus {
+        outline: 2px solid var(--mint-border);
+        outline-offset: 1px;
+      }
+
+      .error-msg {
+        margin: 10px 0 0;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--danger);
+        display: none;
+      }
+
+      .error-msg.visible { display: block; }
+
+      .actions {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .btn-primary {
+        padding: 12px 20px;
+        border-radius: 11px;
+        border: 1.5px solid transparent;
+        background: #257985;
+        color: #ffffff;
+        font-size: 14.5px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .btn-primary:hover { background: #1d616b; }
+
+      html.dark .btn-primary {
+        background: #a3e4df;
+        color: #082429;
+      }
+
+      html.dark .btn-primary:hover { background: #b8ede9; }
+
+      .status-box {
+        display: none;
+        margin-top: 18px;
+        padding: 16px 18px;
+        border-radius: 12px;
+        background: var(--mint-soft);
+        border: 1.5px solid var(--mint-border);
+        font-size: 14px;
+        color: var(--text);
+      }
+
+      html:not(.dark) .status-box { color: var(--mint-text); }
+
+      .status-box.visible { display: block; }
+
+      .status-actions {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .copy-btn {
+        padding: 8px 13px;
+        border-radius: 9px;
+        border: 1.5px solid var(--mint-border);
+        background: var(--surface);
+        color: var(--text);
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      footer {
+        background: var(--surface);
+        border-top: 1.5px solid var(--border);
+        padding: 22px 0;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+
+      .footer-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .footer-links a {
+        color: var(--saltwater);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .footer-links a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <a class="brand" href="./">
+          <svg viewBox="0 0 36 36" width="30" height="30" aria-hidden="true">
+            <rect width="36" height="36" rx="9" fill="#257985" />
+            <rect x="5.5" y="8.5" width="20" height="7" rx="3.5" fill="#FFFFFF" />
+            <rect x="10.5" y="20.5" width="20" height="7" rx="3.5" fill="#A3E4DF" />
+          </svg>
+          <span>SRT Subtitle Translator</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./">Website</a>
+          <a href="./privacy.html">Privacy</a>
+          <a class="active" href="./support.html">Support</a>
+          <a href="https://webutilitystudio.github.io/" target="_blank" rel="noopener noreferrer">WebUtilityStudio</a>
+          <a href="https://www.youtube.com/@webutilitystudio" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle light or dark theme">
+            Dark / Light
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="card" aria-label="Frequently Asked Questions">
+        <span class="badge">WebUtilityStudio · Support Center</span>
+        <h1>Help, FAQ &amp; Contact Support</h1>
+        <p class="subtitle">
+          Quick troubleshooting answers for subtitle files, active-tab video captions, timing sync, and translation engines — or send a message below.
+        </p>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Which subtitle formats are supported for import and export?</summary>
+            <p>
+              Drag &amp; drop up to 10 <code>.srt</code>, <code>.vtt</code> (WebVTT), or <code>.ass</code> / <code>.ssa</code> files at once. You can export translated subtitles as <code>.srt</code>, <strong>Bilingual SRT</strong> (custom line order), <code>.ass</code>, <code>.vtt</code>, <code>.txt</code>, or Multi-Language Packs.
+            </p>
+          </details>
+          <details>
+            <summary>Video Captions shows "no tracks found" on YouTube or an HTML5 player — what should I try?</summary>
+            <p>
+              Confirm the video actually has Closed Captions (<code>CC</code>), switch the CC toggle on inside the player for 1–2 seconds, then click <strong>Get Video Captions</strong> again in the Side Panel. On YouTube, opening <em>Show transcript</em> also surfaces timed caption tracks immediately.
+            </p>
+          </details>
+          <details>
+            <summary>How do Standard mode and Custom API Key mode differ?</summary>
+            <p>
+              <strong>Standard (Smart Auto)</strong> prefers Chrome's built-in on-device <code>Translator</code> API when available and seamlessly handles remaining pairs with zero configuration. <strong>Studio Quality</strong> lets you paste your own OpenAI, Groq, Gemini, or DeepL key, stored strictly locally in <code>chrome.storage.local</code>.
+            </p>
+          </details>
+          <details>
+            <summary>How many languages are supported and where are my settings stored?</summary>
+            <p>
+              The extension is localized across <strong>54 languages</strong>. All parsed subtitle cues, inline edits, timing shifts (±0.5s), preferences, and API keys stay 100% locally in your browser.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Contact Support Form">
+        <h2>Contact Support</h2>
+        <p class="subtitle">
+          Request a new feature, report a bug on a video site or subtitle format, or ask for setup assistance.
+        </p>
+
+        <form id="support-form" novalidate>
+          <div class="options" role="radiogroup" aria-label="Support topic">
+            <label class="option">
+              <input type="radio" name="topic" value="Feature Request" />
+              <span>Feature Request</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="topic" value="Bug Report" />
+              <span>Bug Report</span>
+            </label>
+            <label class="option">
+              <input type="radio" name="topic" value="Question / Setup Help" />
+              <span>Question / Setup Help</span>
+            </label>
+          </div>
+
+          <label class="field-label" for="details">
+            Description (site URL, subtitle format, or idea details)
+          </label>
+          <textarea
+            id="details"
+            name="details"
+            placeholder="Describe your question, the subtitle format (.srt / .vtt / .ass), steps to reproduce, or feature suggestion..."
+          ></textarea>
+
+          <label class="field-label" for="reply-email">
+            Your email (optional — only if you want a direct reply)
+          </label>
+          <input
+            id="reply-email"
+            name="replyEmail"
+            type="email"
+            placeholder="you@example.com (optional)"
+          />
+
+          <p id="error-msg" class="error-msg" role="alert">
+            Please choose a topic or write a brief description before sending.
+          </p>
+
+          <div class="actions">
+            <button type="submit" class="btn-primary">Send Support Message</button>
+          </div>
+        </form>
+
+        <section id="status-box" class="status-box" aria-live="polite">
+          <strong>Support message prepared!</strong> Your mail client should open addressed to
+          <code>srtsub.app@gmail.com</code>. If no default mail app opened, copy the formatted message below.
+          <div class="status-actions">
+            <button type="button" id="copy-btn" class="copy-btn">Copy Message Text</button>
+            <span id="copy-confirm"></span>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <span>&copy; 2026 WebUtilityStudio · 100% Local · Manifest V3</span>
+        <div class="footer-links">
+          <a href="./">Website</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+          <a href="https://www.youtube.com/watch?v=drgYxMRq8LQ" target="_blank" rel="noopener noreferrer">Watch Demo</a>
+          <a href="https://www.youtube.com/@webutilitystudio" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://webutilitystudio.github.io/">More Tools</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (btn) {
+          function syncLabel() {
+            btn.textContent = document.documentElement.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+          }
+          syncLabel();
+          btn.addEventListener('click', function () {
+            var isDark = document.documentElement.classList.toggle('dark');
+            syncLabel();
+            try {
+              localStorage.setItem('wus-site-theme', isDark ? 'dark' : 'light');
+            } catch (e) {}
+          });
+        }
+
+        var form = document.getElementById('support-form');
+        var detailsEl = document.getElementById('details');
+        var emailEl = document.getElementById('reply-email');
+        var errorEl = document.getElementById('error-msg');
+        var statusEl = document.getElementById('status-box');
+        var copyBtn = document.getElementById('copy-btn');
+        var copyConfirm = document.getElementById('copy-confirm');
+        var lastBody = '';
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var checked = form.querySelector('input[name="topic"]:checked');
+          var topic = checked ? checked.value : '';
+          var details = (detailsEl.value || '').trim();
+          var email = (emailEl.value || '').trim();
+
+          if (!topic && !details) {
+            errorEl.classList.add('visible');
+            return;
+          }
+          errorEl.classList.remove('visible');
+
+          var finalTopic = topic || 'Support Inquiry';
+          var subject = 'SRT Subtitle Translator Support: ' + finalTopic;
+          lastBody =
+            'Topic: ' + finalTopic + '\n' +
+            'Details: ' + (details || '(none)') + '\n' +
+            'Reply Email: ' + (email || '(not provided)') + '\n' +
+            'Extension ID: ickgeddgohknjefmfmaiifjkigeghhce\n';
+
+          statusEl.classList.add('visible');
+          var mailtoUrl =
+            'mailto:srtsub.app@gmail.com?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' +
+            encodeURIComponent(lastBody);
+
+          window.location.href = mailtoUrl;
+        });
+
+        copyBtn.addEventListener('click', function () {
+          if (!lastBody) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastBody).then(function () {
+              copyConfirm.textContent = 'Copied!';
+            });
+          } else {
+            copyConfirm.textContent = 'Ready to copy from mail draft.';
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -23,7 +23,8 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 
 - Landing Page & Docs: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/
 - Privacy Policy: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/privacy.html
-- Feedback & Support Form: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html
+- Help, FAQ & Support: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html
+- Exit Survey: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html
 - Chrome Web Store: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce
 - Chrome Web Store Reviews: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce/reviews
 - Product Demo Video (YouTube): https://www.youtube.com/watch?v=drgYxMRq8LQ

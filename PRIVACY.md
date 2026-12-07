@@ -36,9 +36,9 @@ Caption scanning only runs when you explicitly switch to or trigger **Video Capt
 
 The use of information received from Google APIs and browser permissions by SRT Subtitle Translator strictly adheres to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use/), including the Limited Use requirements. Data accessed in the active tab is used solely to provide user-requested subtitle extraction, translation, editing, and export features, and is never transferred to third parties for advertising, data brokering, or model training by the developer.
 
-## 7. Optional Feedback & Uninstall Survey
+## 7. Optional Support & Feedback
 
-If you choose to submit optional uninstall feedback or in-app feedback via our [Feedback & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html), participation is completely voluntary and does not collect personal data or email addresses automatically.
+If you choose to submit a question, bug report, or feature request via our [Help & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html), participation is completely voluntary and does not collect personal data or email addresses automatically.
 
 ## 8. Changes to This Policy
 
@@ -46,4 +46,4 @@ We may update this Privacy Policy as the extension evolves. Any updates will be 
 
 ## 9. Contact
 
-If you have questions about this Privacy Policy or data handling in SRT Subtitle Translator, please reach out via our [Feedback & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html) or via the Chrome Web Store support tab for this extension.
+If you have questions about this Privacy Policy or data handling in SRT Subtitle Translator, please reach out via our [Help & Support page](https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html) or via the Chrome Web Store support tab for this extension.
