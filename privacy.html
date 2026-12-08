@@ -6,7 +6,7 @@
     <title>Privacy Policy — SRT Subtitle Translator | WebUtilityStudio</title>
     <meta
       name="description"
-      content="Privacy Policy for SRT Subtitle Translator by WebUtilityStudio: 100% local Manifest V3 architecture, zero developer servers, zero analytics, and Chrome Web Store Limited Use compliance."
+      content="Privacy Policy for SRT Subtitle Translator by WebUtilityStudio: files open on your device, on-device AI runs locally when supported, cloud translation sends subtitle text to your chosen provider."
     />
     <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/privacy.html" />
     <meta property="og:type" content="article" />
@@ -267,7 +267,7 @@
       <article class="doc-card">
         <div class="meta-row">
           <span class="pill">WebUtilityStudio · Manifest V3</span>
-          <span class="pill">100% Local · Zero Tracking</span>
+          <span class="pill">On-Device AI or Cloud · Zero Tracking</span>
         </div>
         <h1>Privacy Policy for SRT Subtitle Translator</h1>
         <p class="effective"><strong>Effective Date:</strong> December 6, 2026</p>
@@ -278,7 +278,7 @@
 
         <h2>1. Overview &amp; Zero-Backend Architecture</h2>
         <p>
-          SRT Subtitle Translator is a Manifest V3 Chrome Side Panel extension built as a 100% local software bundle with zero external CDNs, analytics scripts, or telemetry trackers. All subtitle parsing (<code>.srt</code>, <code>.vtt</code>, <code>.ass</code>, <code>.ssa</code>), cue editing, timing synchronization, and file exports run locally inside your browser.
+          SRT Subtitle Translator is a Manifest V3 Chrome Side Panel extension packaged without external CDNs, analytics scripts, or telemetry trackers. <strong>Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose.</strong> All subtitle parsing (<code>.srt</code>, <code>.vtt</code>, <code>.ass</code>, <code>.ssa</code>), cue editing, timing synchronization, and file exports execute directly inside your browser.
         </p>
 
         <h2>2. Information We Do Not Collect</h2>
@@ -292,7 +292,7 @@
         <h2>3. How Subtitle Translation Works</h2>
         <p>You control which translation engine processes the subtitle lines you explicitly choose to translate:</p>
         <ul>
-          <li><strong>Standard (Smart Auto) Mode:</strong> On supported devices, SRT Subtitle Translator prioritizes Chrome's built-in On-Device AI (<code>Translator</code> / <code>LanguageDetector</code> APIs), processing text 100% locally on your computer. When On-Device AI is unavailable for a language pair or device, only the subtitle text segments you submit for translation are sent directly from your browser to public translation endpoints (<code>translate.googleapis.com</code> or fallback <code>api.mymemory.translated.net</code>) to return translated text. Subtitle files are never saved on any developer server.</li>
+          <li><strong>Standard (Smart Auto) Mode:</strong> On supported devices and language pairs, SRT Subtitle Translator prioritizes Chrome's built-in On-Device AI (<code>Translator</code> / <code>LanguageDetector</code> APIs), processing subtitle text locally on your computer. When Chrome On-Device AI is unavailable, the extension clearly indicates Fast Cloud mode and sends only the subtitle text segments you choose to translate directly from your browser to public translation endpoints (<code>translate.googleapis.com</code> or fallback <code>api.mymemory.translated.net</code>). Subtitle files are never uploaded to any developer server.</li>
           <li><strong>Studio Quality (Custom API Key) Mode:</strong> If you enter your own API key for OpenAI, Groq, Google Gemini, or DeepL, your key is stored strictly locally in <code>chrome.storage.local</code> on your device. Translation requests are sent directly from your browser over HTTPS to the provider endpoint you selected. We never see, proxy, or log your API keys or prompts.</li>
         </ul>
 
@@ -330,7 +330,7 @@
 
     <footer>
       <div class="container footer-row">
-        <span>&copy; 2026 WebUtilityStudio · 100% Local · Manifest V3</span>
+        <span>&copy; 2026 WebUtilityStudio · Manifest V3 · Zero Tracking</span>
         <div class="footer-links">
           <a href="./">Overview &amp; Docs</a>
           <a href="./support.html">Support</a>

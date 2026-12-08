@@ -8,7 +8,7 @@
 
 ## 1. Overview & Zero-Backend Architecture
 
-SRT Subtitle Translator is a Manifest V3 Chrome Side Panel extension built as a 100% local software bundle with zero external CDNs, analytics scripts, or telemetry trackers. All subtitle parsing (`.srt`, `.vtt`, `.ass`, `.ssa`), cue editing, timing synchronization, and file exports run locally inside your browser.
+SRT Subtitle Translator is a Manifest V3 Chrome Side Panel extension packaged with zero external CDNs, analytics scripts, or telemetry trackers. **Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose.** All subtitle parsing (`.srt`, `.vtt`, `.ass`, `.ssa`), cue editing, timing synchronization, and file exports run directly inside your browser.
 
 ## 2. Information We Do Not Collect
 
@@ -21,7 +21,7 @@ SRT Subtitle Translator is a Manifest V3 Chrome Side Panel extension built as a 
 
 You control which translation engine processes the subtitle lines you explicitly choose to translate:
 
-- **Standard (Smart Auto) Mode:** On supported devices, SRT Subtitle Translator prioritizes Chrome's built-in On-Device AI (`Translator` / `LanguageDetector` APIs), processing text 100% locally on your computer. When On-Device AI is unavailable for a language pair or device, only the subtitle text segments you submit for translation are sent directly from your browser to public translation endpoints (`translate.googleapis.com` or fallback `api.mymemory.translated.net`) to return the translated text. Subtitle files are never saved on any developer server.
+- **Standard (Smart Auto) Mode:** On supported devices and language pairs, SRT Subtitle Translator prioritizes Chrome's built-in On-Device AI (`Translator` / `LanguageDetector` APIs), translating subtitle text locally on your computer. When On-Device AI is unavailable, the Side Panel indicates Fast Cloud mode and sends only the subtitle text segments you submit directly from your browser to public translation endpoints (`translate.googleapis.com` or fallback `api.mymemory.translated.net`) to return the translated text. Subtitle files are never saved on any developer server.
 - **Studio Quality (Custom API Key) Mode:** If you enter your own API key for OpenAI, Groq, Google Gemini, or DeepL, your key is stored strictly locally in `chrome.storage.local` on your device. Translation requests are sent directly from your browser over HTTPS to the provider endpoint you selected. We never see, proxy, or log your API keys or prompts.
 
 ## 4. Local Storage & Settings

@@ -3,25 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SRT Subtitle Translator — Local Chrome Side Panel Subtitle &amp; Caption Translator</title>
+    <title>SRT Subtitle Translator — Translate SRT Without Changing Timestamps</title>
     <meta
       name="description"
-      content="100% local Manifest V3 Chrome Side Panel extension by WebUtilityStudio for translating .srt, .vtt, and .ass subtitle files and YouTube/HTML5 video captions in 54 languages with timing sync and bilingual export."
+      content="Translate SRT without changing timestamps in Chrome Side Panel. Files are opened on your device; on-device translation runs locally when supported, and cloud translation sends subtitle text to the provider you choose."
     />
     <link rel="canonical" href="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WebUtilityStudio" />
-    <meta property="og:title" content="SRT Subtitle Translator — 100% Local Chrome Side Panel Translator" />
+    <meta property="og:title" content="SRT Subtitle Translator — Translate SRT Without Changing Timestamps" />
     <meta
       property="og:description"
-      content="Translate .srt, .vtt, .ass files and active-tab video captions with +-0.5s timing sync, bilingual export, and zero tracking."
+      content="Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose."
     />
     <meta property="og:url" content="https://webutilitystudio.github.io/srt-subtitle-translator-privacy/" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="SRT Subtitle Translator — WebUtilityStudio" />
     <meta
       name="twitter:description"
-      content="Instant local translator for .srt, .vtt, .ass subtitle files and active-tab video captions with timing sync and bilingual export."
+      content="Translate SRT without changing timestamps in Chrome Side Panel across 54 UI languages and your engine's supported pairs."
     />
     <link
       rel="icon"
@@ -47,7 +47,7 @@
             "subjectOf": {
               "@id": "https://www.youtube.com/watch?v=drgYxMRq8LQ"
             },
-            "description": "100% local Manifest V3 Chrome Side Panel extension for translating .srt, .vtt, and .ass subtitle files and active-tab video captions with +-0.5s timing sync and bilingual export.",
+            "description": "Translate SRT without changing timestamps. Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose.",
             "offers": {
               "@type": "Offer",
               "price": "0",
@@ -65,7 +65,7 @@
               "Translate .srt, .vtt, .ass, and .ssa subtitle files",
               "Extract and translate YouTube and HTML5 active-tab video captions",
               "Batch translation queue up to 10 files at once",
-              "54 languages",
+              "54 interface languages with supported language pairs of the selected translation engine",
               "Inline cue editing and +-0.5s timing synchronization",
               "Export SRT, Bilingual SRT, ASS, VTT, TXT, and Multi-Language Packs"
             ]
@@ -125,7 +125,7 @@
                 "name": "Are my subtitle files stored on any developer server?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "No. Parsing, editing, timing shifts, settings, and exports run 100% locally in Chrome with zero developer backend servers, analytics, or telemetry."
+                  "text": "No. Files open on your device and parsing, editing, timing shifts, and exports run locally in Chrome with zero developer backend servers. Only subtitle text is sent to Chrome On-Device AI or your chosen cloud provider when translating."
                 }
               },
               {
@@ -466,6 +466,68 @@
         color: var(--muted);
       }
 
+      .sample-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 14px;
+      }
+
+      @media (max-width: 780px) {
+        .sample-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .sample-box {
+        background: var(--surface);
+        border: 1.5px solid var(--border);
+        border-radius: 16px;
+        padding: 18px;
+      }
+
+      .sample-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+        flex-wrap: wrap;
+      }
+
+      .sample-head h3 {
+        margin: 0;
+        font-size: 15.5px;
+      }
+
+      .sample-pre {
+        margin: 0;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--surface-alt);
+        color: var(--text);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-x: auto;
+        white-space: pre;
+      }
+
+      .mode-note {
+        background: var(--mint-soft);
+        border: 1.5px solid var(--mint-border);
+        border-radius: 12px;
+        padding: 13px 16px;
+        font-size: 14px;
+        color: var(--text);
+        margin-bottom: 30px;
+      }
+
+      html:not(.dark) .mode-note {
+        color: var(--mint-text);
+      }
+
       footer {
         background: var(--surface);
         border-top: 1.5px solid var(--border);
@@ -528,11 +590,11 @@
       <section class="hero">
         <span class="pill">
           <span class="pill-dot" aria-hidden="true"></span>
-          <span>100% Local · Manifest V3 · Zero Tracking</span>
+          <span>Manifest V3 · On-Device AI or Cloud · Zero Tracking</span>
         </span>
-        <h1>Translate .SRT, .VTT &amp; .ASS Subtitles Directly in Chrome Side Panel</h1>
+        <h1>Translate SRT without changing timestamps</h1>
         <p class="lead">
-          Translate subtitle files and live YouTube or HTML5 video captions across 54 languages while preserving timestamps, cue indexes, and formatting tags — with zero heavy local models, zero CDNs, and zero tracking.
+          Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose. Preserves <code>.srt</code>, <code>.vtt</code>, and <code>.ass</code> formatting across 54 UI languages and your selected engine's language pairs.
         </p>
         <div class="cta-row">
           <a
@@ -543,6 +605,7 @@
           >
             Add to Chrome
           </a>
+          <a class="btn btn-secondary" href="#sample-srt">See sample SRT</a>
           <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
           <a
             class="btn btn-secondary"
@@ -586,9 +649,57 @@
           <p>Select 2–10 target languages (or use the Top EU preset) to translate and export multiple subtitle files in one batch.</p>
         </article>
         <article class="card">
-          <h3>54 Languages · Zero Tracking</h3>
-          <p>Translate subtitles and use the interface across 54 languages. All parsing, editing, settings, and API keys stay strictly on your device.</p>
+          <h3>54 UI Languages · Flexible Engine Pairs</h3>
+          <p>Interface localized in 54 Chrome Web Store languages, supporting any language pair handled by Chrome On-Device AI, Fast Cloud, or your Custom API provider.</p>
         </article>
+      </section>
+
+      <h2 id="sample-srt" class="section-title">Try Sample SRT (Before &amp; After)</h2>
+      <section aria-label="Sample SRT Before and After">
+        <div class="sample-grid">
+          <article class="sample-box">
+            <div class="sample-head">
+              <h3>Before · <code>demo-original.srt</code></h3>
+              <a class="btn btn-secondary" href="./samples/demo-original.srt" download>Download Original .SRT</a>
+            </div>
+            <pre class="sample-pre">1
+00:00:01,200 --&gt; 00:00:04,500
+&lt;i&gt;Welcome back to the editing bay.&lt;/i&gt;
+Today we align multi-track captions cleanly.
+
+2
+00:00:04,700 --&gt; 00:00:08,150
+Notice how every cue keeps exact start and end times.
+
+3
+00:00:08,350 --&gt; 00:00:11,900
+Inline formatting like &lt;i&gt;emphasis&lt;/i&gt; and pauses
+stays intact across every line break.</pre>
+          </article>
+
+          <article class="sample-box">
+            <div class="sample-head">
+              <h3>After · <code>demo-translated-es.srt</code></h3>
+              <a class="btn btn-secondary" href="./samples/demo-translated-es.srt" download>Download Spanish .SRT</a>
+            </div>
+            <pre class="sample-pre">1
+00:00:01,200 --&gt; 00:00:04,500
+&lt;i&gt;Bienvenidos de nuevo a la sala de edición.&lt;/i&gt;
+Hoy alineamos subtítulos multipista con precisión.
+
+2
+00:00:04,700 --&gt; 00:00:08,150
+Fíjate en cómo cada bloque conserva los tiempos exactos.
+
+3
+00:00:08,350 --&gt; 00:00:11,900
+El formato en línea como &lt;i&gt;énfasis&lt;/i&gt; y las pausas
+se mantienen intactos en cada salto de línea.</pre>
+          </article>
+        </div>
+        <div class="mode-note">
+          <strong>Transparent Translation Mode:</strong> Both files hold 6 cues with 100% identical timestamps and preserved <code>&lt;i&gt;</code> tags. Files open directly on your device; Standard mode runs Chrome On-Device AI locally when supported, or sends cue text to your chosen cloud provider when local AI is unavailable or Custom API mode is selected.
+        </div>
       </section>
 
       <h2 class="section-title">How It Works in 3 Steps</h2>
@@ -626,7 +737,7 @@
 
     <footer>
       <div class="container footer-row">
-        <span>&copy; 2026 WebUtilityStudio · 100% Local · Manifest V3 · Zero Tracking</span>
+        <span>&copy; 2026 WebUtilityStudio · Manifest V3 · Zero Tracking</span>
         <div class="footer-links">
           <a href="./privacy.html">Privacy Policy</a>
           <a href="./support.html">Support</a>

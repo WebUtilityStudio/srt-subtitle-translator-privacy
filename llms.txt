@@ -1,6 +1,6 @@
 # SRT Subtitle Translator
 
-> Chrome Manifest V3 browser extension by WebUtilityStudio for 100% local subtitle translation, inline cue editing, video caption extraction, timing sync, and bilingual export inside Chrome's Side Panel.
+> Chrome Manifest V3 browser extension by WebUtilityStudio to translate SRT without changing timestamps inside Chrome's Side Panel. Files are opened on your device. On-device translation runs locally when supported. Cloud translation sends subtitle text to the provider you choose.
 
 SRT Subtitle Translator lets video editors, students, researchers, and content creators translate subtitle files and active-tab video captions cleanly without developer servers, accounts, or tracking.
 
@@ -9,7 +9,7 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 - **Persistent Side Panel UI (`sidePanel`)**: Opens alongside YouTube or any HTML5 video page and stays open while you navigate.
 - **Batch File Queue (Up to 10 Files)**: Drag & drop `.srt`, `.vtt` (WebVTT), and `.ass` / `.ssa` (SubStation Alpha) files while keeping cue numbers, timestamps, and HTML/SSA formatting tags intact.
 - **YouTube & HTML5 Active-Tab Video Captions**: Extract closed captions from the currently active video tab and load tracks straight into the translator.
-- **54 Languages**: Translate subtitles and use the localized Chrome Web Store interface across 54 languages (covering regional variants like `English US/UK`, `Portuguese BR/PT`, `Spanish ES/LatAm`, `Chinese CN/TW`).
+- **54 UI Languages & Engine Pairs**: Extension interface localized across 54 Chrome Web Store languages, supporting any language pair offered by your selected translation engine (Chrome On-Device AI, Fast Cloud, or OpenAI / Groq / Gemini / DeepL).
 - **Inline Editing & `±0.5s` Timing Synchronization**: Click any original or translated cue to edit inline, filter cues by keyword, or shift timestamps by `-0.5s`, `0.0s` reset, or `+0.5s`.
 - **Flexible Export Options**: Export `.srt`, **Bilingual SRT** (configurable Translation-on-top or Original-on-top line order), `.ass`, `.vtt`, `.txt`, and Multi-Language Packs (`2–10` languages).
 
@@ -24,6 +24,8 @@ SRT Subtitle Translator lets video editors, students, researchers, and content c
 - Landing Page & Docs: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/
 - Privacy Policy: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/privacy.html
 - Help, FAQ & Support: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/support.html
+- Sample Original SRT: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/samples/demo-original.srt
+- Sample Translated Spanish SRT: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/samples/demo-translated-es.srt
 - Exit Survey: https://webutilitystudio.github.io/srt-subtitle-translator-privacy/uninstall.html
 - Chrome Web Store: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce
 - Chrome Web Store Reviews: https://chromewebstore.google.com/detail/srt-subtitle-translator/ickgeddgohknjefmfmaiifjkigeghhce/reviews
