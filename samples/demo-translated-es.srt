@@ -1,0 +1,28 @@
+1
+00:00:01,200 --> 00:00:04,500
+<i>Bienvenidos de nuevo a la sala de edición.</i>
+Hoy alineamos subtítulos multipista con precisión.
+
+2
+00:00:04,700 --> 00:00:08,150
+Fíjate en cómo cada bloque conserva los tiempos exactos.
+
+3
+00:00:08,350 --> 00:00:11,900
+El formato en línea como <i>énfasis</i> y las pausas
+se mantienen intactos en cada salto de línea.
+
+4
+00:00:12,100 --> 00:00:15,650
+Si el diálogo se desfasa un poco, desplaza las pistas
+±0.5s sin abrir un editor pesado.
+
+5
+00:00:15,850 --> 00:00:19,400
+Cambia a la Vista Bilingüe para revisar cada frase
+justo al lado de la pista original.
+
+6
+00:00:19,600 --> 00:00:23,000
+Exporta archivos <i>.srt</i>, <i>.vtt</i> o <i>.ass</i>
+listos para subir directamente desde tu panel lateral.
