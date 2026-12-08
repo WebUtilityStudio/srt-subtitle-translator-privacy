@@ -1,0 +1,28 @@
+1
+00:00:01,200 --> 00:00:04,500
+<i>Welcome back to the editing bay.</i>
+Today we align multi-track captions cleanly.
+
+2
+00:00:04,700 --> 00:00:08,150
+Notice how every cue keeps exact start and end times.
+
+3
+00:00:08,350 --> 00:00:11,900
+Inline formatting like <i>emphasis</i> and pauses
+stays intact across every line break.
+
+4
+00:00:12,100 --> 00:00:15,650
+If dialogue drifts slightly, shift all tracks
+by ±0.5s without opening a heavy editor.
+
+5
+00:00:15,850 --> 00:00:19,400
+Switch to Bilingual View to proofread each phrase
+right beside the original track.
+
+6
+00:00:19,600 --> 00:00:23,000
+Export ready-to-upload <i>.srt</i>, <i>.vtt</i>,
+or <i>.ass</i> files directly from your Side Panel.
